@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Insurance</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="./style.css">
+<script  src="./main.js"></script>
+</head>
+
+<body >
+
+
+<header class="container py-3 d-flex justify-content-between align-items-center">
+    <h6 ><img style="width: 30%;" src="./images/logoipsum-216-removebg-preview.png" alt="loading"></h6>
+
+    <nav class="navbar navbar-expand-md ">
+       <div class="dropdown mx-3">
+        <a class="dropdown-toggle text-dark text-decoration-none" href="#" role="button"  aria-expanded="false" data-bs-toggle="dropdown">
+            Travel Insurance
+        </a>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Single Trip</a></li>
+            <li><a class="dropdown-item" href="#">Multi Trip</a></li>
+        </ul>
+    </div>
+   
+    <div><a href="" class="text-dark text-decoration-none">Emergency Assistance</a></div>
+    <div class="dropdown mx-3">
+        <a class="dropdown-toggle text-dark text-decoration-none" href="#" role="button" aria-expanded="false" data-bs-toggle="dropdown">
+           Customer Service
+        </a>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">About Us</a></li>
+            <li><a class="dropdown-item" href="#">Contact Us</a></li>
+        </ul>
+    </div>
+     </nav>
+</header>
+
+
+<section style="margin-top: 10%;" class="hero-section d-flex align-items-center ">
+    <div class="container text-center">
+
+        <h6 class="text-uppercase ">Breaking the limits of traditional travel insurance</h6>
+        <h1 >Find the Right Plan for You</h1>
+
+        <div style="width: 30%;height: 10%;" class="quote-card p-4">
+
+   
+    <ul class="nav nav-tabs mb-3 fw-bold" id="tripTab">
+        <li class="nav-item">
+            <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#singleTrip">
+                Single Trip
+            </button>
+        </li>
+        <li class="nav-item ">
+            <button class="nav-link" data-bs-toggle="tab" data-bs-target="#multiTrip">
+                Multi Trip
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content">
+
+        
+        <div class="tab-pane fade show active text-start fw-bold" id="singleTrip">
+       <form id="Form" action="" >
+
+           <label  class="form-label fw-bold text-start">Where are you travelling?</label>
+
+                    <select id="destination"   class="form-select mb-3">
+                        <option selected disabled>Type or choose your destination</option>
+                        <option>Australia</option>
+                        <option>Indonesia</option>
+                        <option>India</option>
+                        <option>USA</option>
+                    </select>
+
+            <label class="form-label">When do you leave?</label>
+            <input id="leavedate" type="date"  class="form-control mb-3">
+
+            <label class="form-label">When do you return?</label>
+            <input id="returndate" type="date" class="form-control mb-3">
+
+            <label class="form-label">Current age of all Travellers?</label>
+            <div class="d-flex mb-3">
+                <input id="age" type="text" class="form-control me-2" style="width:80px;">
+                <button class="btn btn-warning">+</button>
+            </div>
+
+            <input type="text" class="form-control mb-3" placeholder="Promo Code">
+
+            <button id="Submit-btn" type="submit" class="btn btn-warning w-100 fw-bold">GET A QUOTE</button>
+        </form>
+
+        </div>
+
+        
+        <div class="tab-pane fade text-start fw-bold" id="multiTrip">
+         <form id="Form2" action="" >
+
+           <label  class="form-label fw-bold text-start">Where are you travelling?</label>
+
+                    <select id="destinations"   class="form-select mb-3">
+                        <option selected disabled>Type or choose your destination</option>
+                        <option>Australia</option>
+                        <option>Indonesia</option>
+                        <option>India</option>
+                        <option>USA</option>
+                    </select>
+
+            <label class="form-label">When do you leave?</label>
+            <input id="leavedate2" type="date"  class="form-control mb-3">
+
+            <label class="form-label">When do you return?</label>
+            <input id="returndate2" type="date" class="form-control mb-3">
+
+           
+
+            <input type="text" class="form-control mb-3" placeholder="Promo Code">
+
+            <button  type="submit" class="btn btn-warning w-100 fw-bold">GET A QUOTE</button>
+        </form>
+        </div>
+
+    </div>
+
+       </div>
+
+    </div>
+</section>
+
+</body>
+</html>
